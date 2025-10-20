@@ -1,0 +1,4 @@
+{
+  "commands.converse.dialogue.empty.success.single": "Showing empty dialogue box to %s players",
+  "commands.converse.dialogue.empty.success.multiple": "Showing empty dialogue box to %s"
+}
